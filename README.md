@@ -1,10 +1,10 @@
 # Physical Reservoir Computing with Pulsed Eddy-Current Transients for Corrosion Detection and Sizing: What a Linear Readout Can and Cannot Recover
 
-**Authors:** Thanh Dat Ly¹, [Jinyi Lee](https://orcid.org/0000-0001-9470-2000)²\*, and [Minhhuy Le](https://orcid.org/0000-0001-6152-6215)³\*  
+**Authors:** Thanh Dat Ly¹, [Jinyi Lee](https://orcid.org/0000-0001-9470-2000)², and [Minhhuy Le](https://orcid.org/0000-0001-6152-6215)³\*  
 ¹ *ICSLab, Phenikaa School of Engineering, Phenikaa University, Hanoi 12116, Vietnam*  
 ² *Department of Electronic Engineering, Chosun University, Gwangju 61452, South Korea*  
 ³ *Faculty of Electrical and Electronic Engineering, Phenikaa School of Engineering, Phenikaa University, Hanoi 12116, Vietnam*  
-\* Corresponding authors: `jinyilee@chosun.ac.kr`, `huy.leminh@phenikaa-uni.edu.vn`
+\* Corresponding authors: `huy.leminh@phenikaa-uni.edu.vn`
 
 ---
 
